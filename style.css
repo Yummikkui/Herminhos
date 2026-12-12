@@ -2,7 +2,11 @@ body {
     background-image: url("imagens/fundo2.png");
     background-size: cover;
     background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
     font-family: "Helvetica Neue", Arial, sans-serif;
+    margin: 0;
+    padding: 10px;
 }
 
 img.center-image {
@@ -25,6 +29,9 @@ img.center-image {
   position: relative;
   width: 90%;
   max-width: 600px;
+  min-height: 400px;
+  padding-bottom: 30px;
+  box-sizing: border-box;
 }   
 
 .texto1 {
@@ -65,6 +72,13 @@ img.botão {
     position: relative;
     z-index: 3;
 }
+
+
+img.botão,
+.botão2 {
+    max-width: 100%;
+}
+
 
 .escondido {
     display: none;
@@ -151,4 +165,45 @@ img.botão {
     transform: scaleY(0.8);
     margin-bottom: -200px;
     padding-top: 10px;
+}
+
+@media (max-width: 600px) {
+
+    img.center-image {
+        width: 90%;
+        margin-top: 0;
+    }
+
+    .square {
+        margin-top: 10px;      /* remove o -200px que faz o quadrado subir sobre o logo */
+        padding: 15px 0 30px 0;
+    }
+
+    .texto1,
+    .texto3 {
+        font-size: 22px;
+        transform: none;
+        margin-top: 0;
+    }
+
+    .texto2,
+    .texto4 {
+        font-size: 12px;
+        margin-top: 10px;
+        transform: none;
+    }
+
+    img.botão {
+        width: 80%;
+        margin-top: 15px;
+    }
+
+    .botão2 {
+        width: 65%;
+        margin-top: 15px;
+    }
+
+    .campos {
+        width: 85%;
+    }
 }
