@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Herminhos</title>
+    <link href="style.css" rel="stylesheet" type="text/css" media="all">
+    
+  </head>
+
+  <body>
+
+    <img src="Imagens/nome 1.png" alt="Herminhos" class="center-image">
+
+    <div class="square">
+
+      <!-- TELA 1: boas-vindas -->
+      <div id="tela-inicial">
+        <p class="texto1">Chegou o HERMINHOS! O melhor lugar para você investir o seu dinheiro, apenas entregue seus dados e haverá um grande retorno!</p>
+        <p class="texto2">Não nós responsabilizamos caso haja um vazamento de dados ou falte qualquer tipo de retorno, tal como não temos nenhum contato de telefone, email ou quaisquer outro tipo de comunicação, não espere soluções, aposte com responsabilidade.</p>
+        <img src="Imagens/BOTÃO.png" alt="Botão" class="botão" id="btn-comecar">
+      </div>
+
+      <!-- TELA 2: inputs -->
+      <div id="tela-inputs" class="escondido">
+        <p class="texto3">Preencha seus dados</p>
+      
+        <div class="campos">
+          <input type="text" placeholder="Nome completo" class="Nome">
+          <input type="text" placeholder="CFP" class="Valor">
+          <input type="text" placeholder="Número do cartão" class="Numero">
+        </div>
+         <img src="Imagens/BOTÃO.png" alt="Botão" class="botão2" id="btn-apostar">
+          <p class="texto4">Assim que apostar, todo seu dinheiro na conta marcada será apostado sem refundos.</p>
+      </div>
+    </div>
+    <script>
+  const telaInicial = document.getElementById("tela-inicial");
+  const telaInputs = document.getElementById("tela-inputs");
+  const botao = document.getElementById("btn-comecar");
+  const btnApostar = document.getElementById("btn-apostar");
+
+  botao.addEventListener("click", () => {
+    telaInicial.classList.add("escondido");
+    telaInputs.classList.remove("escondido");
+  });
+
+  btnApostar.addEventListener("click", () => {
+    document.body.innerHTML = "";
+    document.body.style.background = "black";
+    document.body.style.backgroundImage = "none";
+
+    const msg = document.createElement("p");
+    msg.textContent = "Obrigado pelos seus dados! Até nunca mais.";
+    msg.style.color = "white";
+    msg.style.textAlign = "center";
+    msg.style.marginTop = "40vh";
+    msg.style.fontSize = "24px";
+    document.body.appendChild(msg);
+
+    setTimeout(() => {
+      window.close();
+      window.location.replace("about:blank");
+    }, 2500);
+  });
+</script>
+
+  </body>
+</html>
+
